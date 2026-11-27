@@ -11,10 +11,12 @@
 
 ## Hi, I’m **Lila-Josey** 🏳️‍⚧️
 
-My best work is 🩸 Transubstantiation which leans into my name. I'm an emerging author living in Brooklyn with my dog Estelle. My goal is to show the obviously unknown sharply.
+<br> Please note: there are two main categories in my work which intersect through literature. Whether programming or writing, the goal is transmission of thoughts. In the lessening space between humans and machines, one finds the same overarching system at work. 
+<br> 
+<br>
+Come and explore my work surrounding the ineffable, and feel free to say hi! 
 
-Thank you for your time,
-LJ
+
 <!-- <p align="center">% active from previous months<br>
 
   <img src="https://github.com/LilaShiba/LilaShiba/blob/main/assets/imgs/Plotactivepercentages.png" width="500">
@@ -22,9 +24,9 @@ LJ
 
 ---
 
-# Writing
+# Active Pipelines
 
-## 📚 Spring Pipeline '26
+## 📚 Spring '26
 
 I love that **As I Lived** and **Through A Prism** split editors sharply. That's my job.
 
@@ -39,7 +41,7 @@ I love that **As I Lived** and **Through A Prism** split editors sharply. That's
 | 🏔️ [**Drowning In Thin Air**](https://docs.google.com/document/d/1vedzMV8iJ907QAnEkNpEsBlQM-t9Y1Mqegq6jcYA0O4/edit?usp=sharing) | [Cafe lit](https://www.cafelitmagazine.uk/2026/09/sometimes-she-bleeds-by-lila-josey.html) Resubmit Winter '27  | Fiction |
 | 🎗️ [**Tiles**](https://docs.google.com/document/d/1vyiyCDfYKHanFjM6L83ARRvhe7NNLWu2MaUnWxa3_wU/edit?usp=sharing) | Under Review  | CNF |
 
-## Summer '26 Works
+## Summer '26 
 
 **You Don't Want This** and **Sometimes She Bleeds** feel most like me. The latter got picked up quiiiick!
 
@@ -56,28 +58,38 @@ I love that **As I Lived** and **Through A Prism** split editors sharply. That's
 | 🏔️ [**You Don't Want This**](https://docs.google.com/document/d/1A2wOHdbE9qv8EEcNKpBsXeuknKEZyAtDfwXLYE1D8Gg/edit?usp=sharing) |Under Review | CNF |
 
 
-## Fall '26 Works
-Focusing on writing the book, which is like reading one. Except it hates you. So much research is going into setting. The FoxWood Wilds is not the project. This one is secret. 
+## Fall '26 
+Keep an eye on Transubstantiation :)
 
 | Title | Status | Genre |
 | :--- | :--- | :--- |
 | ✨ [**Black Sparkly Patches**](https://docs.google.com/document/d/1umAmC1pVh4usqgbs0KDRd81bnZCfO_4vMOUs_zjVuLE/edit?usp=sharing) |Under Review | Experimental  |
 | 🍒 [**Cherry Blossoms**](https://docs.google.com/document/d/1z-4tZnr9IpBj1csUOmI-XDFEmqoOABsvS0_iCNwddmE/edit?usp=sharing) | Under Review  | CNF |
-| 🦊 [**FoxWood Wilds: Preview**](https://docs.google.com/document/d/1W0Wou1BLEjh04ywTExJruPuuhp-HULiO6KVqT2ePnF0/edit?usp=sharing) | Preview | Fantasy  |
 | 🧈 [**Give Them Hope**](https://docs.google.com/document/d/1sHKMYqDIFRmIB9R60-sxCRoFUfyXfaNXBnIa0ZBmM2c/edit?usp=sharing) | Under Review | Fiction |
 | 🩸 [**Transubstantiation**](https://docs.google.com/document/d/1ENV8OouL--awSbB1Zvb-69hYDg-9UWyn3jUYUGeYdcc/edit?usp=sharing) | Under Review | CNF |
 | 🌀 [**Fall Poems 3**](https://docs.google.com/document/d/1Ui3thH3n6vjT2TDcShwrYbGXI7RbyxlefDWsd6ogrW0/edit?usp=sharing) | Under Review | Poetry |
 | 🚬 [**Fucking Cory**](https://docs.google.com/document/d/1eIzjpfqFuvwvVvNEz72-wlleC-pWp8VPS4qpub5glFM/edit?usp=sharing) | Under Review | Fiction |
 
 
-## Winter 2027 Residencies 
+## Winter '27  
+Focusing on writing my first fictional novel, and agitating the masses. 
 
-Being trans and why we need to be around others:
+| Title | Status | Genre |
+| :--- | :--- | :--- |
+| 🦊 [**FoxWood Wilds: Preview**](https://docs.google.com/document/d/1W0Wou1BLEjh04ywTExJruPuuhp-HULiO6KVqT2ePnF0/edit?usp=sharing) | Preview | 80k word Fantasy Novel |
+| 🎗️ [**Death Doula**](#) | Drafting  | CNF |
+
+<br>
+
+## Current Challenges 
+Below are proposed and passed anti-trans laws in the USA. The rate of change is indicative of social engineering in real time. 
 
 <br>
 
 ![img](https://github.com/LilaShiba/LilaShiba/blob/main/assets/imgs/trans.png)
 
+
+## Grants & Things
 
 | Title | Status | Location |
 | :--- | :--- | :--- |
