@@ -14,7 +14,7 @@
 <br> Please note: there are two main categories in my work which intersect through literature. Whether programming or writing, the goal is transmission of thoughts. In the lessening space between humans and machines, one finds the same overarching system at work. 
 <br> 
 <br>
-Come and explore my work surrounding the ineffable, and feel free to say hi! 
+Come and explore the curiosities containing the ineffable, and feel free to say hi! 
 
 
 <!-- <p align="center">% active from previous months<br>
