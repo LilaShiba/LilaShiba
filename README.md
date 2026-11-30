@@ -32,7 +32,7 @@ I love that **As I Lived** and **Through A Prism** split editors sharply. That's
 
 | Title | Status | Genre |
 | :--- | :--- | :--- |
-| 🦬 [**A Wind Blows Heavy**](https://thereview.mcneese.edu/the-wind-blows-heavy/) | Summer '26 [Boudin / Mcneese Review](https://thereview.mcneese.edu/the-wind-blows-heavy/)  | CNF |
+| 🦬 [**A Wind Blows Heavy**](https://thereview.mcneese.edu/the-wind-blows-heavy/) | Summer '26 [Boudin / Mcneese Review](https://thereview.mcneese.edu/the-wind-blows-heavy/) <br> Nominated for the '27 [Monarch Butterfly Award](https://monarch.gay/nominate/) | CNF |
 | 🩸 [**As I Lived**](https://www.litmagazine.org/as-i-lived/) | Fall '26 [LIT magazine Issue 44](https://www.litmagazine.org/as-i-lived/) | Fiction |
 | 🍅 [**Tomato**](https://www.thewordsfaire.com/shop/p/preorder-microscopic-a-creative-collection) | Summer '26 [Microscopic](https://www.thewordsfaire.com/shop/p/preorder-microscopic-a-creative-collection)| CNF |
 | 🪟 [**From a Window Sill**](https://docs.google.com/document/d/1EkHodpOoeKGmZjK_v4kQLNptoETfFl98U32vmd9fS4A/edit?usp=sharing) | Retired |Fiction |
